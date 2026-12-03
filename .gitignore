@@ -1,0 +1,32 @@
+# Секреты
+.env
+.env.*
+*.env
+
+# Исполняемые файлы
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Бинарники Go
+/grab
+/bot
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+
+# Исключение
+!.env.example
